@@ -38,7 +38,7 @@ Toutes les villes que vous ajoutez sont gardées en mémoire dans l'application.
 ***
 ### Ajouter-une-ville
 Explications en vidéo 📹.
-![Ajouter une ville](https://zupimages.net/viewer.php?id=20/42/0bwo.gif)
+![Ajouter une ville](https://zupimages.net/up/20/42/0bwo.gif)
 Pour ajouter une ville il vous suffit d'écrire quelque chose à faire dans le champ What needs to be done ? et d'appuyer sur la touche Entrée. La tâche s'ajoute ensuite à votre liste existante.
 
 
