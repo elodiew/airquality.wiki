@@ -1,4 +1,4 @@
-[Air Quality en ligne ici !](https://air-quality.elodie-devgirl.com/)
+[Air Quality web site !](https://air-quality.elodie-devgirl.com/)
 
 Welcome to the airquality wiki!
 
