@@ -16,22 +16,23 @@ Demo like this : (https://air-quality.elodie-devgirl.com/)
 
 Avec cette application, vous pourrez :
 
-- [Ajouter une ville](#Ajouter-une-ville)
-- [Supprimer une ville](#Supprimer-une-ville)
-- [Changer de langue](#Changer-de-langue)
-- [Se connecter](#Connection)
-- [Se déconnecter](#deconnection)
-- [Créer un compte](#Créer-un-compte)
-- [Interface d'administration supprimer des villes sur l'application](#Interface-d'-administration-supp)
-- [Interface d'administration créer des villes sur l'application](#Interface-d'-administration-create)
+- [Add city](#add-city)
+- [Delete city](#Delete-city)
+- [Change language](#Change-lang)
+- [Connection](#Connection)
+- [Déconnection](#deconnection)
+- [Create acoount](#Create-account)
+- [Interface d'administration pour supprimer des villes via l'application](#Interface-supp-city)
+- [Interface d'administration pour créer des villes via l'application](#Interface-create-city)
 
 
 Toutes les villes que vous ajoutez sont gardées en mémoire dans l'application. Vous pouvez donc quitter l'application et retrouver vos villes lorsque vous revenez !
 
 ***
-### Ajouter-une-ville
+### add-city
+[Add city]
 Explications en vidéo 📹.
-![Ajouter une ville](https://zupimages.net/up/20/42/0bwo.gif)
+![Add city](https://zupimages.net/up/20/42/0bwo.gif)
 Pour ajouter une ville il vous suffit d'écrire une ville dans le formulaire et d'appuyer sur la touche Entrée ou sur le bouton "Ajouter". La ville s'ajoute ensuite à votre liste existante.
 
 
