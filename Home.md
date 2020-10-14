@@ -30,7 +30,7 @@ Toutes les villes que vous ajoutez sont gardées en mémoire dans l'application.
 
 ***
 ### add-city
-[Add city]
+### Add city 
 Explications en vidéo 📹.
 ![Add city](https://zupimages.net/up/20/42/0bwo.gif)
 Pour ajouter une ville il vous suffit d'écrire une ville dans le formulaire et d'appuyer sur la touche Entrée ou sur le bouton "Ajouter". La ville s'ajoute ensuite à votre liste existante.
