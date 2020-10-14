@@ -22,59 +22,58 @@ Avec cette application, vous pourrez :
 - [Connection](#Connection)
 - [Déconnection](#deconnection)
 - [Create acoount](#Create-account)
-- [Interface d'administration pour supprimer des villes via l'application](#Interface-supp-city)
-- [Interface d'administration pour créer des villes via l'application](#Interface-create-city)
+- [Administration interface to delete cities via the app](#Admin-delete-city)
+- [Interface d'administration pour ajouter des villes via l'application](#Admin-add-city)
 
 
 Toutes les villes que vous ajoutez sont gardées en mémoire dans l'application. Vous pouvez donc quitter l'application et retrouver vos villes lorsque vous revenez !
 
 ***
 ### add-city
-### Add city 
 Explications en vidéo 📹.
 ![Add city](https://zupimages.net/up/20/42/0bwo.gif)
 Pour ajouter une ville il vous suffit d'écrire une ville dans le formulaire et d'appuyer sur la touche Entrée ou sur le bouton "Ajouter". La ville s'ajoute ensuite à votre liste existante.
 
 
 ***
-### Supprimer-une-ville
+### Delete-city
 Explications en vidéo 📹.
-![Supprimer une ville](https://zupimages.net/up/20/42/bmtu.gif)
+![Delete city](https://zupimages.net/up/20/42/bmtu.gif)
 Pour supprimer une ville, cliquez sur le bouton "supprimer", pour valider la suppression.
 
 ***
-### Changer-de-langue
+### Change-lang
 Explications en vidéo 📹
-![Changer de langue](https://zupimages.net/up/20/42/eyqz.gif)Pour changer la langue de l'application, cliquez sur le bouton "lang" dans le menu, et sélectionner votre langue.
+![Change language](https://zupimages.net/up/20/42/eyqz.gif)Pour changer la langue de l'application, cliquez sur le bouton "lang" dans le menu, et sélectionner votre langue.
 
 ***
 ### Connection
 Explications en vidéo 📹
-![Se connecter](https://zupimages.net/up/20/42/2rmt.gif) Pour se connecter, cliquez sur le bouton "se connecter" dans le menu.
+![Connection](https://zupimages.net/up/20/42/2rmt.gif) Pour se connecter, cliquez sur le bouton "se connecter" dans le menu.
 Le bouton ouvre une page de connexion, ou vous pouvez entrer vos identifiants.
 
 
 ***
 ### deconnection
 Explications en vidéo 📹
-![Se déconnecter](https://zupimages.net/up/20/42/ridi.gif) Pour se déconnecter, cliquez sur le bouton "se déconnecter" dans le menu.
+![Déconnection](https://zupimages.net/up/20/42/ridi.gif) Pour se déconnecter, cliquez sur le bouton "se déconnecter" dans le menu.
 Vous êtes alors déconnecter de votre compte.
 
 ***
-### Créer-un-compte
+### Create-account
 Explications en vidéo 📹
-![Créer un compte](https://zupimages.net/up/20/42/klm9.gif)
+![Create account](https://zupimages.net/up/20/42/klm9.gif)
 Pour créer un compte, cliquez sur le bouton "créer un compte" dans le menu.
 Le bouton ouvre une page de création de compte, ou vous pouvez entrer vos identifiants pour la création de celui-ci.
 
 ***
-### Interface-d'-administration-supp
+### Admin-delete-city
 Explications en vidéo 📹
-![Interface d'administration supprimer des villes sur l'application](https://zupimages.net/up/20/42/9hnm.gif)Pour supprimer toutes les villes via l'interface d'administration, cliquez sur le bouton "admin" dans le menu, une page admin s'ouvre, ou vous pouvez cliquez sur "supprimer" à coter de chaque villes que vous souhaitez supprimer de l'application.
+![Administration interface to delete cities via the app](https://zupimages.net/up/20/42/9hnm.gif)Pour supprimer toutes les villes via l'interface d'administration, cliquez sur le bouton "admin" dans le menu, une page admin s'ouvre, ou vous pouvez cliquez sur "supprimer" à coter de chaque villes que vous souhaitez supprimer de l'application.
  
 
 ***
-### Interface-d'-administration-create
+### Admin-add-city
 Explications en vidéo 📹
-![Interface d'administration créer des villes sur l'application](https://zupimages.net/up/20/42/65cj.gif)Pour ajouter des villes via l'interface d'administration, cliquez sur le bouton "admin" dans le menu, une page admin s'ouvre, ou vous pouvez ajouter une ville dans le formulaire, et cliquez sur "ajouter" pour ajouter les villes de votre choix à l'application.
+![Administration interface to add cities via the app](https://zupimages.net/up/20/42/65cj.gif)Pour ajouter des villes via l'interface d'administration, cliquez sur le bouton "admin" dans le menu, une page admin s'ouvre, ou vous pouvez ajouter une ville dans le formulaire, et cliquez sur "ajouter" pour ajouter les villes de votre choix à l'application.
 
