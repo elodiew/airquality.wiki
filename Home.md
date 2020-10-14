@@ -69,7 +69,7 @@ Le bouton ouvre une page de création de compte, ou vous pouvez entrer vos ident
 ***
 ### Admin-delete-city
 Explications en vidéo 📹
-![Administration interface to delete cities via the app](https://zupimages.net/up/20/42/9hnm.gif)Pour supprimer toutes les villes via l'interface d'administration, cliquez sur le bouton "admin" dans le menu, une page admin s'ouvre, ou vous pouvez cliquez sur "supprimer" à coter de chaque villes que vous souhaitez supprimer de l'application.
+![Administration interface to delete cities via the app](https://zupimages.net/up/20/42/65cj.gif)Pour supprimer toutes les villes via l'interface d'administration, cliquez sur le bouton "admin" dans le menu, une page admin s'ouvre, ou vous pouvez cliquez sur "supprimer" à coter de chaque villes que vous souhaitez supprimer de l'application.
  
 
 ***
